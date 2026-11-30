@@ -1,0 +1,21 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/v/v5q7swfuh.css';
+import '../../css/z/ztrqpfo4h.css';
+import '../../css/k/k41wfsrpv.css';
+import '../../css/a/ac2605gmc.css';
+import '../../css/l/l4d4-sb8p.css';
+import '../../css/u/us3sr9wkj.css';
+
+const viewBox = {"width":16,"height":16};
+const content = `<g class="ft5dv1b6b"><defs><mask id="SVGLr57kykN" width="20" height="20" x="-2" y="-2" maskUnits="userSpaceOnUse"><rect class="v5q7swfuh"/><path class="ztrqpfo4h"/></mask><mask id="SVG5CAJl8Ms" width="20" height="20" x="-2" y="-2" maskUnits="userSpaceOnUse"><rect class="v5q7swfuh"/><path class="k41wfsrpv"/></mask></defs><g mask="url(#SVG5CAJl8Ms)"><g mask="url(#SVGLr57kykN)"><path class="ac2605gmc"/></g></g><path class="l4d4-sb8p"/><path class="us3sr9wkj"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"kubai-duotone:tags"} {...others} />);
+}
+
+export default Component;

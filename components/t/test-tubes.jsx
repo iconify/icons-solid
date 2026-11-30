@@ -1,0 +1,20 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/n/nrj6p8qat.css';
+import '../../css/n/n67dehbco.css';
+import '../../css/h/hfx0e4a5h.css';
+import '../../css/p/phupauker.css';
+import '../../css/o/og2lqx-2y.css';
+import '../../css/k/k-oo49v0o.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="nrj6p8qat"><path class="n67dehbco"/><path class="hfx0e4a5h"/><path class="phupauker"/><path class="og2lqx-2y"/><path class="k-oo49v0o"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"kubai-line:test-tubes"} {...others} />);
+}
+
+export default Component;

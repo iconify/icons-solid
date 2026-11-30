@@ -1,0 +1,20 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/q/qdjgp8b_j.css';
+import '../../css/w/wsglxoj6d.css';
+import '../../css/s/suu7nmvzb.css';
+import '../../css/c/cyc80sbdq.css';
+import '../../css/b/bb2_yei5v.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="qdjgp8b_j"/><path class="wsglxoj6d"/><path class="suu7nmvzb"/><path class="cyc80sbdq"/><path class="bb2_yei5v"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"iconaut:vector-circle"} {...others} />);
+}
+
+export default Component;

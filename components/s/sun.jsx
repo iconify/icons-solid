@@ -1,0 +1,24 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/c/c-is5pb0b.css';
+import '../../css/x/xhoh5ub6f.css';
+import '../../css/i/i_5ai5b-y.css';
+import '../../css/d/dgliajbvs.css';
+import '../../css/v/vz-5uvplk.css';
+import '../../css/h/hm0k6vjes.css';
+import '../../css/w/w1wsb1_gf.css';
+import '../../css/d/dlpmkxb-e.css';
+import '../../css/b/b80c96bsi.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="c-is5pb0b"/><path class="xhoh5ub6f"/><path class="i_5ai5b-y"/><path class="dgliajbvs"/><path class="vz-5uvplk"/><path class="hm0k6vjes"/><path class="w1wsb1_gf"/><path class="dlpmkxb-e"/><path class="b80c96bsi"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"kineticons:sun"} {...others} />);
+}
+
+export default Component;

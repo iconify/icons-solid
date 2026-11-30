@@ -1,0 +1,23 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/f/fntzryfta.css';
+import '../../css/m/mu96qeulw.css';
+import '../../css/a/a8cyhwbdj.css';
+import '../../css/c/ckb6tabks.css';
+import '../../css/y/ysa21_bqc.css';
+import '../../css/j/j3rzavb7t.css';
+import '../../css/l/lyjh-sarx.css';
+import '../../css/q/q7kpryb3v.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="fntzryfta"/><path class="mu96qeulw"/><path class="a8cyhwbdj"/><path class="ckb6tabks"/><path class="ysa21_bqc"/><path class="j3rzavb7t"/><path class="lyjh-sarx"/><path class="q7kpryb3v"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"kineticons:calendar-sync"} {...others} />);
+}
+
+export default Component;

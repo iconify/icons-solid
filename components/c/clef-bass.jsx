@@ -1,0 +1,19 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/d/dt0cm9dhy.css';
+import '../../css/o/ol_pv6jip.css';
+import '../../css/w/w5pv_2bae.css';
+import '../../css/g/g819g5bvk.css';
+import '../../css/w/wcug0hnsv.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="dt0cm9dhy"><path class="ol_pv6jip"/><path class="w5pv_2bae"/><path class="g819g5bvk"/><path class="wcug0hnsv"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"kineticons:clef-bass"} {...others} />);
+}
+
+export default Component;

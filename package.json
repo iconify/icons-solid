@@ -1,7 +1,7 @@
 {
   "name": "@iconify-solid/circle-flags",
   "type": "module",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "homepage": "https://icon-sets.iconify.design/circle-flags/",
   "bugs": "https://github.com/iconify/icons-solid/issues",
   "license": "MIT",
@@ -481,6 +481,10 @@
     "./es-ar": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/e/es-ar.jsx"
+    },
+    "./es-as": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/e/es-as.jsx"
     },
     "./es-ce": {
       "types": "./types/vn2rmosy.d.ts",

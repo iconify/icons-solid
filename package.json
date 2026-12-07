@@ -1,7 +1,7 @@
 {
   "name": "@iconify-solid/thesvg",
   "type": "module",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "homepage": "https://icon-sets.iconify.design/thesvg/",
   "bugs": "https://github.com/iconify/icons-solid/issues",
   "license": "MIT",
@@ -569,6 +569,10 @@
     "./amul": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/a/amul.jsx"
+    },
+    "./amux-ai": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/a/amux-ai.jsx"
     },
     "./ana": {
       "types": "./types/vn2rmosy.d.ts",
@@ -4537,6 +4541,10 @@
     "./flux-black-forest-labs": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/f/flux-black-forest-labs.jsx"
+    },
+    "./fluxer": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/f/fluxer.jsx"
     },
     "./flydotio": {
       "types": "./types/vn2rmosy.d.ts",

@@ -2,11 +2,12 @@ import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
 
 const viewBox = {"width":24,"height":24};
-const content = `<style>.cx4pz1b4o {
-  fill: currentColor;
-  d: path("M5 8h14l-7 7Z");
-  opacity: var(--svg-opacity--0-2, 0.2);
-  stroke: none;
+const content = `<style>.a5wemabtu {
+  d: path("M5 11.5v-3h4v3");
+}
+
+.g18ctfakn {
+  d: path("M15 11.5v-3h4v3");
 }
 
 .hntgybcog {
@@ -17,18 +18,17 @@ const content = `<style>.cx4pz1b4o {
   stroke-width: var(--svg-stroke-width--1-5px, 1.5px);
 }
 
-.l9z5uubso {
-  d: path("M15 8V5h4v3");
+.j-rfgxbdg {
+  d: path("M5 11.5h14l-7 7Z");
 }
 
-.y62iljmfo {
-  d: path("M5 8V5h4v3");
+.u5zu0hbft {
+  fill: currentColor;
+  d: path("M5 11.5h14l-7 7Z");
+  opacity: var(--svg-opacity--0-2, 0.2);
+  stroke: none;
 }
-
-.yx2y4tasg {
-  d: path("M5 8h14l-7 7Z");
-}
-</style><g class="hntgybcog"><path class="cx4pz1b4o"/><path class="yx2y4tasg"/><path class="y62iljmfo"/><path class="l9z5uubso"/></g>`;
+</style><g class="hntgybcog"><path class="u5zu0hbft"/><path class="j-rfgxbdg"/><path class="a5wemabtu"/><path class="g18ctfakn"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

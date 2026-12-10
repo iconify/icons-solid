@@ -2,26 +2,22 @@ import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
 
 const viewBox = {"width":24,"height":24};
-const content = `<style>.e7rvj549s {
+const content = `<style>.cqw1yd37m {
+  d: path("M13.5 2 11 4.5h2.5L11 7");
+}
+
+.d_2hqvb3w {
   stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("m3 15 2.5 -2.5L8 15l2.5 -2.5L13 15l2.5 -2.5L18 15l2.5 -2.5");
+  d: path("m3 13 2.5 -2.5L8 13l2.5 -2.5L13 13l2.5 -2.5L18 13l2.5 -2.5");
   opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.kry_r4p8f {
-  d: path("m3 20 2.5 -2.5L8 20l2.5 -2.5L13 20l2.5 -2.5L18 20l2.5 -2.5");
+.hsdocabsb {
+  d: path("m3 13 2.5 -2.5L8 13l2.5 -2.5L13 13l2.5 -2.5L18 13l2.5 -2.5");
 }
 
-.opw7blv_u {
-  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("m3 20 2.5 -2.5L8 20l2.5 -2.5L13 20l2.5 -2.5L18 20l2.5 -2.5");
-  opacity: var(--svg-opacity--0-2, 0.2);
-}
-
-.pk71tebzc {
-  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
-  d: path("M13.5 4 11 6.5h2.5L11 9");
-  opacity: var(--svg-opacity--0-2, 0.2);
+.p759u9b6l {
+  d: path("m3 18 2.5 -2.5L8 18l2.5 -2.5L13 18l2.5 -2.5L18 18l2.5 -2.5");
 }
 
 .s0phu2bbs {
@@ -32,14 +28,18 @@ const content = `<style>.e7rvj549s {
   stroke-width: var(--svg-stroke-width--2-5px, 2.5px);
 }
 
-.xr4pgs06d {
-  d: path("m3 15 2.5 -2.5L8 15l2.5 -2.5L13 15l2.5 -2.5L18 15l2.5 -2.5");
+.ya0dtrnfj {
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("m3 18 2.5 -2.5L8 18l2.5 -2.5L13 18l2.5 -2.5L18 18l2.5 -2.5");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
 
-.zmjbj80iu {
-  d: path("M13.5 4 11 6.5h2.5L11 9");
+.ykyezg7uj {
+  stroke-width: var(--svg-stroke-width--5-5px, 5.5px);
+  d: path("M13.5 2 11 4.5h2.5L11 7");
+  opacity: var(--svg-opacity--0-2, 0.2);
 }
-</style><g class="s0phu2bbs"><path class="pk71tebzc"/><path class="e7rvj549s"/><path class="opw7blv_u"/><path class="zmjbj80iu"/><path class="xr4pgs06d"/><path class="kry_r4p8f"/></g>`;
+</style><g class="s0phu2bbs"><path class="ykyezg7uj"/><path class="d_2hqvb3w"/><path class="ya0dtrnfj"/><path class="cqw1yd37m"/><path class="hsdocabsb"/><path class="p759u9b6l"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -22,10 +22,6 @@ const content = `<style>.e-3fufbxq {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.oqfv9rb9x {
-  d: path("M2 21h20");
-}
-
 .tj_906bjf {
   d: path("M4 3v9h16V3");
 }
@@ -33,7 +29,7 @@ const content = `<style>.e-3fufbxq {
 .w60p31c9m {
   d: path("M5 15v6");
 }
-</style><g class="nrj6p8qat"><path class="tj_906bjf"/><path class="l8dn9jbyp"/><path class="w60p31c9m"/><path class="e2nq-yvbg"/><path class="e-3fufbxq"/><path class="oqfv9rb9x"/></g>`;
+</style><g class="nrj6p8qat"><path class="tj_906bjf"/><path class="l8dn9jbyp"/><path class="w60p31c9m"/><path class="e2nq-yvbg"/><path class="e-3fufbxq"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

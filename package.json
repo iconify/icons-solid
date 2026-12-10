@@ -1,7 +1,7 @@
 {
   "name": "@iconify-solid/cbi",
   "type": "module",
-  "version": "1.0.55",
+  "version": "1.0.56",
   "homepage": "https://icon-sets.iconify.design/cbi/",
   "bugs": "https://github.com/iconify/icons-solid/issues",
   "license": "CC-BY-NC-SA-4.0",
@@ -329,6 +329,10 @@
     "./appletv-sim": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/a/appletv-sim.jsx"
+    },
+    "./aqara": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/a/aqara.jsx"
     },
     "./aqara-a100": {
       "types": "./types/vn2rmosy.d.ts",
@@ -1826,6 +1830,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/d/dreame.jsx"
     },
+    "./dreame-logo": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/d/dreame-logo.jsx"
+    },
     "./driveway": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/d/driveway.jsx"
@@ -2890,9 +2898,21 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/i/icloud.jsx"
     },
+    "./ikea": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/i/ikea.jsx"
+    },
     "./ikea-5-spot": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/i/ikea-5-spot.jsx"
+    },
+    "./ikea-bilresa-dual-button": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/i/ikea-bilresa-dual-button.jsx"
+    },
+    "./ikea-bilresa-scroll-wheel": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/i/ikea-bilresa-scroll-wheel.jsx"
     },
     "./ikea-blind-closed": {
       "types": "./types/vn2rmosy.d.ts",
@@ -2934,6 +2954,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/i/ikea-fornuftig.jsx"
     },
+    "./ikea-grillplats": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/i/ikea-grillplats.jsx"
+    },
     "./ikea-gunnarp-panel": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/i/ikea-gunnarp-panel.jsx"
@@ -2965,6 +2989,14 @@
     "./ikea-jakobsbyn": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/i/ikea-jakobsbyn.jsx"
+    },
+    "./ikea-kajplats-e14-clear": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/i/ikea-kajplats-e14-clear.jsx"
+    },
+    "./ikea-kajplats-gu10": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/i/ikea-kajplats-gu10.jsx"
     },
     "./ikea-kallax1": {
       "types": "./types/vn2rmosy.d.ts",
@@ -2998,9 +3030,17 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/i/ikea-musik-vertical.jsx"
     },
+    "./ikea-myggbett": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/i/ikea-myggbett.jsx"
+    },
     "./ikea-paparlamp": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/i/ikea-paparlamp.jsx"
+    },
+    "./ikea-parasoll": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/i/ikea-parasoll.jsx"
     },
     "./ikea-pilskott": {
       "types": "./types/vn2rmosy.d.ts",
@@ -5086,6 +5126,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/r/raspberry-pi.jsx"
     },
+    "./raychem": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/r/raychem.jsx"
+    },
     "./rbb1": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/r/rbb1.jsx"
@@ -5926,6 +5970,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/s/sonoff-0p1.jsx"
     },
+    "./sonoff-logo": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/s/sonoff-logo.jsx"
+    },
     "./sonos": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/s/sonos.jsx"
@@ -6313,6 +6361,10 @@
     "./tap-dial": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/t/tap-dial.jsx"
+    },
+    "./tapo-logo": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/t/tapo-logo.jsx"
     },
     "./target": {
       "types": "./types/vn2rmosy.d.ts",

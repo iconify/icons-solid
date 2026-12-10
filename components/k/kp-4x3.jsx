@@ -1,16 +1,13 @@
 import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
-import '../../css/d/dehr59jsw.css';
-import '../../css/d/d2kvgvbvc.css';
-import '../../css/s/s3c7gp24g.css';
-import '../../css/x/xe9rt-35e.css';
-import '../../css/f/f6wrmw3ja.css';
-import '../../css/z/z_5zfwboy.css';
-import '../../css/y/y69on0bqm.css';
-import '../../css/w/wdcvaccng.css';
+import '../../css/m/mv96rqb6c.css';
+import '../../css/x/x1uj7nbcg.css';
+import '../../css/h/hjjyot6ak.css';
+import '../../css/h/h88wzskax.css';
+import '../../css/e/e1dd9tb0b.css';
 
 const viewBox = {"width":640,"height":480};
-const content = `<defs><clipPath id="SVGrkLM3bRB"><path class="dehr59jsw"/></clipPath></defs><g clip-path="url(#SVGrkLM3bRB)" transform="translate(-4.8 -.1)scale(.93768)" class="d2kvgvbvc"><path class="s3c7gp24g"/><path class="xe9rt-35e"/><path class="f6wrmw3ja"/><path class="z_5zfwboy"/><path class="y69on0bqm"/><path class="wdcvaccng"/></g>`;
+const content = `<path class="mv96rqb6c"/><path class="x1uj7nbcg"/><path class="hjjyot6ak"/><circle class="h88wzskax"/><path class="e1dd9tb0b"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

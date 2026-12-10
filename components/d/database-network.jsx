@@ -1,0 +1,31 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+
+const viewBox = {"width":24,"height":24};
+const content = `<style>.nrj6p8qat {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.pdqax8bek {
+  d: path("M18 4C18 5.1046 15.3138 6 12 6C8.6862 6 6 5.1046 6 4C6 2.8954 8.6862 2 12 2C15.3138 2 18 2.8954 18 4ZM6 4V15C6 16.1046 8.6862 17 12 17C15.3138 17 18 16.1046 18 15V4M6 9.5C6 10.6046 8.6862 11.5 12 11.5C15.3138 11.5 18 10.6046 18 9.5M12 17V21.5M3 21.5H21");
+}
+
+.u7g_gvbhy {
+  fill: currentColor;
+  d: path("M12 20C12.8284 20 13.5 20.6716 13.5 21.5C13.5 22.3284 12.8284 23 12 23C11.1716 23 10.5 22.3284 10.5 21.5C10.5 20.6716 11.1716 20 12 20Z");
+  stroke: none;
+}
+</style><g class="nrj6p8qat"><path class="pdqax8bek"/><path class="u7g_gvbhy"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"keyline-icons:database-network"} {...others} />);
+}
+
+export default Component;

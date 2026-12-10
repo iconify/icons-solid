@@ -1,7 +1,7 @@
 {
   "name": "@iconify-solid/kubai-duotone",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage": "https://icon-sets.iconify.design/kubai-duotone/",
   "bugs": "https://github.com/iconify/icons-solid/issues",
   "license": "MIT",
@@ -818,6 +818,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/c/cpu.jsx"
     },
+    "./cream-jar": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/c/cream-jar.jsx"
+    },
     "./credit-card": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/c/credit-card.jsx"
@@ -1630,6 +1634,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/l/link.jsx"
     },
+    "./lipstick": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/l/lipstick.jsx"
+    },
     "./list": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/l/list.jsx"
@@ -1802,6 +1810,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/m/minimize.jsx"
     },
+    "./mirror": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/m/mirror.jsx"
+    },
     "./modem": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/m/modem.jsx"
@@ -1889,6 +1901,10 @@
     "./nail": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/n/nail.jsx"
+    },
+    "./nail-polish": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/n/nail-polish.jsx"
     },
     "./navigation": {
       "types": "./types/vn2rmosy.d.ts",
@@ -2029,6 +2045,10 @@
     "./percent": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/p/percent.jsx"
+    },
+    "./perfume": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/p/perfume.jsx"
     },
     "./person-standing": {
       "types": "./types/vn2rmosy.d.ts",
@@ -2273,6 +2293,10 @@
     "./rewind": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/r/rewind.jsx"
+    },
+    "./ring-light": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/r/ring-light.jsx"
     },
     "./road": {
       "types": "./types/vn2rmosy.d.ts",

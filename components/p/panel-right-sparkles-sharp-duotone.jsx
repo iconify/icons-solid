@@ -26,7 +26,13 @@ const content = `<style>.b442c0bgv {
 .kse2j4bnn {
   d: path("M4 11V22H22V4H11M16 4V22");
 }
-</style><g class="gp_8x1bzb"><path class="kse2j4bnn"/><path clip-rule="evenodd" class="b442c0bgv"/><path class="kkkfxvbwi"/></g>`;
+
+.vvdwu3noc {
+  fill: currentColor;
+  d: path("M16 4H22V22H16Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path class="vvdwu3noc"/><path class="kse2j4bnn"/><path clip-rule="evenodd" class="b442c0bgv"/><path class="kkkfxvbwi"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -22,10 +22,17 @@ const content = `<style>.gp_8x1bzb {
   stroke: none;
 }
 
+.pj7ho7bfq {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M22 12L2 2L3.8856 12Z");
+  stroke: none;
+}
+
 .znmg3kb4h {
   d: path("M4.8881 20.556L2 22L3.8856 12L2 2L22 12L15.8393 15.0804M3.8856 12L22 12");
 }
-</style><g class="gp_8x1bzb"><path class="znmg3kb4h"/><path class="i787-pb0p"/><path class="k6tsawspk"/></g>`;
+</style><g class="gp_8x1bzb"><path class="pj7ho7bfq"/><path class="znmg3kb4h"/><path class="i787-pb0p"/><path class="k6tsawspk"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

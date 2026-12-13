@@ -19,7 +19,13 @@ const content = `<style>.gif58rbjy {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="gif58rbjy"/><path class="im529ibwx"/></g>`;
+
+.r43zr5m2c {
+  fill: currentColor;
+  d: path("M22 12L3.4714 2.12C2.7309 1.7251 1.8627 2.363 2.0182 3.1877L3.575 11.4441C3.6097 11.6278 3.627 11.8139 3.627 12Z");
+  stroke: none;
+}
+</style><g class="nrj6p8qat"><path class="r43zr5m2c"/><path class="gif58rbjy"/><path class="im529ibwx"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -9,6 +9,13 @@ const content = `<style>.b442c0bgv {
   stroke: none;
 }
 
+.c87jxe7nq {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M16 4H22V22H16Z");
+  stroke: none;
+}
+
 .gp_8x1bzb {
   fill: none;
   stroke: currentColor;
@@ -26,7 +33,7 @@ const content = `<style>.b442c0bgv {
 .kse2j4bnn {
   d: path("M4 11V22H22V4H11M16 4V22");
 }
-</style><g class="gp_8x1bzb"><path class="kse2j4bnn"/><path clip-rule="evenodd" class="b442c0bgv"/><path class="kkkfxvbwi"/></g>`;
+</style><g class="gp_8x1bzb"><path class="c87jxe7nq"/><path class="kse2j4bnn"/><path clip-rule="evenodd" class="b442c0bgv"/><path class="kkkfxvbwi"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

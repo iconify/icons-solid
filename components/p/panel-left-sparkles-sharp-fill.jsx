@@ -16,10 +16,16 @@ const content = `<style>.gp_8x1bzb {
   stroke: none;
 }
 
+.kzpjfsqor {
+  fill: currentColor;
+  d: path("M8 4H2V22H8Z");
+  stroke: none;
+}
+
 .wokz6rbki {
   d: path("M20 11V22H2V4H13M8 4V22");
 }
-</style><g class="gp_8x1bzb"><path class="wokz6rbki"/><path clip-rule="evenodd" class="i_x30hber"/></g>`;
+</style><g class="gp_8x1bzb"><path class="kzpjfsqor"/><path class="wokz6rbki"/><path clip-rule="evenodd" class="i_x30hber"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

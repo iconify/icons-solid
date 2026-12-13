@@ -16,10 +16,16 @@ const content = `<style>.gp_8x1bzb {
   stroke: none;
 }
 
+.mnz6zac2n {
+  fill: currentColor;
+  d: path("M12 8C12 5.7909 10.2091 4 8 4L2 4L2 17L9 17C10.6569 17 12 18.3431 12 20Z");
+  stroke: none;
+}
+
 .ya0ec9b9h {
   d: path("M14.6668 16.935L14 17.1707C12.8348 17.5825 12 18.6937 12 20C12 18.3431 10.6569 17 9 17L2 17L2 4L8 4C10.2091 4 12 5.7909 12 8C12 5.7909 13.7909 4 16 4L22 4L22 13M12 8L12 20");
 }
-</style><g class="gp_8x1bzb"><path class="ya0ec9b9h"/><path clip-rule="evenodd" class="hajm-_n-t"/></g>`;
+</style><g class="gp_8x1bzb"><path class="mnz6zac2n"/><path class="ya0ec9b9h"/><path clip-rule="evenodd" class="hajm-_n-t"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

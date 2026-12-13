@@ -1,7 +1,7 @@
 {
   "name": "@iconify-solid/tabler",
   "type": "module",
-  "version": "1.0.24",
+  "version": "1.0.25",
   "homepage": "https://icon-sets.iconify.design/tabler/",
   "bugs": "https://github.com/iconify/icons-solid/issues",
   "license": "MIT",
@@ -3642,6 +3642,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/b/brand-arc.jsx"
     },
+    "./brand-arch-linux": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/b/brand-arch-linux.jsx"
+    },
     "./brand-asana": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/b/brand-asana.jsx"
@@ -3685,6 +3689,10 @@
     "./brand-bandlab": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/b/brand-bandlab.jsx"
+    },
+    "./brand-bash": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/b/brand-bash.jsx"
     },
     "./brand-beats": {
       "types": "./types/vn2rmosy.d.ts",
@@ -4014,6 +4022,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/b/brand-facebook-filled.jsx"
     },
+    "./brand-fedora": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/b/brand-fedora.jsx"
+    },
     "./brand-feedly": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/b/brand-feedly.jsx"
@@ -4258,6 +4270,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/b/brand-kakao-talk.jsx"
     },
+    "./brand-kali-linux": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/b/brand-kali-linux.jsx"
+    },
     "./brand-kbin": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/b/brand-kbin.jsx"
@@ -4313,6 +4329,14 @@
     "./brand-linqpad": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/b/brand-linqpad.jsx"
+    },
+    "./brand-linux": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/b/brand-linux.jsx"
+    },
+    "./brand-linux-mint": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/b/brand-linux-mint.jsx"
     },
     "./brand-livewire": {
       "types": "./types/vn2rmosy.d.ts",
@@ -4441,6 +4465,10 @@
     "./brand-nextjs": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/b/brand-nextjs.jsx"
+    },
+    "./brand-nginx": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/b/brand-nginx.jsx"
     },
     "./brand-nodejs": {
       "types": "./types/vn2rmosy.d.ts",
@@ -8950,6 +8978,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/c/congruent-to.jsx"
     },
+    "./conjunction": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/c/conjunction.jsx"
+    },
     "./connection": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/c/connection.jsx"
@@ -11961,6 +11993,10 @@
     "./fall": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/f/fall.jsx"
+    },
+    "./faucet": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/f/faucet.jsx"
     },
     "./favicon": {
       "types": "./types/vn2rmosy.d.ts",
@@ -15498,6 +15534,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/j/jump-rope.jsx"
     },
+    "./jupiter": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/j/jupiter.jsx"
+    },
     "./karate": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/k/karate.jsx"
@@ -16906,6 +16946,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/l/luggage-off.jsx"
     },
+    "./lunar-node": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/l/lunar-node.jsx"
+    },
     "./lungs": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/l/lungs.jsx"
@@ -17677,6 +17721,10 @@
     "./menu-order": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/m/menu-order.jsx"
+    },
+    "./mercury": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/m/mercury.jsx"
     },
     "./mesh": {
       "types": "./types/vn2rmosy.d.ts",
@@ -18974,6 +19022,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/n/needle-thread.jsx"
     },
+    "./neptune": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/n/neptune.jsx"
+    },
     "./network": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/n/network.jsx"
@@ -19653,6 +19705,10 @@
     "./opacity-filled": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/o/opacity-filled.jsx"
+    },
+    "./opposition": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/o/opposition.jsx"
     },
     "./option": {
       "types": "./types/vn2rmosy.d.ts",
@@ -21058,6 +21114,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/p/plus-minus.jsx"
     },
+    "./pluto": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/p/pluto.jsx"
+    },
     "./png": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/p/png.jsx"
@@ -22350,6 +22410,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/s/satellite-off.jsx"
     },
+    "./saturn": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/s/saturn.jsx"
+    },
     "./sausage": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/s/sausage.jsx"
@@ -22577,6 +22641,10 @@
     "./selector": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/s/selector.jsx"
+    },
+    "./self-hosting": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/s/self-hosting.jsx"
     },
     "./semi-trailer": {
       "types": "./types/vn2rmosy.d.ts",
@@ -26601,6 +26669,10 @@
     "./upload": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/u/upload.jsx"
+    },
+    "./uranus": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/u/uranus.jsx"
     },
     "./urgent": {
       "types": "./types/vn2rmosy.d.ts",

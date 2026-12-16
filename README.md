@@ -1,6 +1,5 @@
 # @iconify-solid/gcp
 
-⚠️ This is an alternative repository. Main repository has moved to [GitLab](https://gitlab.com/iconify-icons/solid/-/tree/gcp).
 **Google Cloud Icons**
 
 Author: Google Cloud

@@ -1,0 +1,23 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/n/n0nj8kbqi.css';
+import '../../css/q/qr333bcjz.css';
+import '../../css/g/g61nbgbro.css';
+import '../../css/t/ts4k1fbzi.css';
+import '../../css/v/vagl3r5ch.css';
+import '../../css/j/jsjn_8ezv.css';
+import '../../css/u/ubcojbcxb.css';
+import '../../css/g/gqjt7qbkl.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><path class="n0nj8kbqi wm-a"/><path class="qr333bcjz wm-a"/><path class="g61nbgbro wm-a"/><path class="ts4k1fbzi wm-k"/><path class="vagl3r5ch wm-k"/><path class="jsjn_8ezv wm-k"/><path class="ubcojbcxb wm-k"/><path class="gqjt7qbkl wm-shine"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"withicons-anime:french-fries"} {...others} />);
+}
+
+export default Component;

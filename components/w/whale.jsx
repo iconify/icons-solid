@@ -1,0 +1,20 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/d/d2kvgvbvc.css';
+import '../../css/u/u3wc18pxd.css';
+import '../../css/l/lcby72bvt.css';
+import '../../css/n/nyt_fyb7d.css';
+import '../../css/n/n4s-tqbje.css';
+import '../../css/m/m41vmnbto.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="d2kvgvbvc"><path class="u3wc18pxd wm-shadow"/><path class="lcby72bvt"/><path class="nyt_fyb7d"/><path class="n4s-tqbje"/><path class="m41vmnbto wm-s"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"withicons-retro:whale"} {...others} />);
+}
+
+export default Component;

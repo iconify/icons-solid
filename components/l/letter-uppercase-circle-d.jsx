@@ -12,14 +12,14 @@ const content = `<style>.cpk0fnbgt {
   stroke-linejoin: round;
 }
 
-.s0e521ped {
+.fde7rbcki {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
-  d: path("M18.7 32V16h3.6a7 7 0 0 1 7 7v2a7 7 0 0 1-7 7z");
+  d: path("M20.06 32V16h3.6a7 7 0 0 1 7 7v2a7 7 0 0 1-7 7z");
 }
-</style><circle class="cpk0fnbgt"/><path class="s0e521ped"/>`;
+</style><circle class="cpk0fnbgt"/><path class="fde7rbcki"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

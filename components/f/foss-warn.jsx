@@ -10,14 +10,11 @@ const content = `<style>.b1l0l7bru {
   d: path("M3.5 39.773L24.052 4.21L44.5 39.791Z");
 }
 
-.b7nwvyzla {
+.e-v3cpp1o {
   cx: 24.06px;
   cy: 33.073px;
-  r: 0.25px;
-  fill: none;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+  r: 0.75px;
+  fill: currentColor;
 }
 
 .st_3xv1jb {
@@ -27,7 +24,7 @@ const content = `<style>.b1l0l7bru {
   stroke-linejoin: round;
   d: path("M24.058 14.677v13.26");
 }
-</style><path class="b1l0l7bru"/><circle class="b7nwvyzla"/><path class="st_3xv1jb"/>`;
+</style><path class="b1l0l7bru"/><circle class="e-v3cpp1o"/><path class="st_3xv1jb"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

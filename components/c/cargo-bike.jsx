@@ -1,0 +1,18 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/h/hntgybcog.css';
+import '../../css/h/h69sp7b_r.css';
+import '../../css/p/py5b35bee.css';
+import '../../css/j/jf4bwpcft.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><circle class="h69sp7b_r"/><circle class="py5b35bee"/><rect class="jf4bwpcft"/><line x1="5.5" x2="9.25" y1="17.25" y2="17.25"/><line x1="14.5" x2="16.75" y1="17.25" y2="17.5"/><line x1="5.5" x2="7" y1="17.25" y2="10"/><line x1="5" x2="7.75" y1="10" y2="10"/><line x1="19" x2="16.75" y1="17.75" y2="8.5"/><line x1="15.25" x2="18" y1="8.5" y2="8.5"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"nodo:cargo-bike"} {...others} />);
+}
+
+export default Component;

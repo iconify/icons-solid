@@ -1,9 +1,9 @@
 import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
-import '../../css/j/jotf7x4ho.css';
+import '../../css/f/f485zcccc.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="jotf7x4ho"/>`;
+const content = `<path class="f485zcccc"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

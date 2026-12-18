@@ -1,11 +1,11 @@
 import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
 import '../../css/y/y9tr6bcfx.css';
-import '../../css/q/q-mhogb-d.css';
-import '../../css/p/p4x9vmytp.css';
+import '../../css/v/vsk0alb7r.css';
+import '../../css/j/jdr1prbie.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="y9tr6bcfx"><path class="q-mhogb-d"/><path transform="matrix(.56 0 0 .56 5.28 5.28)" class="p4x9vmytp"/></g>`;
+const content = `<g class="y9tr6bcfx"><path class="vsk0alb7r"/><path transform="matrix(.56 0 0 .56 5.28 5.28)" class="jdr1prbie"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

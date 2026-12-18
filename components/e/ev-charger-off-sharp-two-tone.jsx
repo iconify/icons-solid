@@ -17,10 +17,10 @@ const content = `<style>.a-ljtccnt {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.kn-22k09p {
-  d: path("M14 14L14 22L2 22L2 2M14 22L22 22M14 17L17 17M8.5714 8.5714L6 12L10 12L6.7 16.4M1.7071 1.7071L22.2929 22.2929");
+.tkb9i5bvu {
+  d: path("M14 14L14 22L2 22L2 2.4142M14 22L21.5858 22M14 17L17 17M8.5714 8.5714L6 12L10 12L6.7 16.4M1.7071 1.7071L22.2929 22.2929");
 }
-</style><g class="gp_8x1bzb"><path clip-rule="evenodd" class="a-ljtccnt"/><path class="kn-22k09p"/></g>`;
+</style><g class="gp_8x1bzb"><path clip-rule="evenodd" class="a-ljtccnt"/><path class="tkb9i5bvu"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

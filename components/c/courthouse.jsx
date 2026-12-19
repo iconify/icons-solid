@@ -1,0 +1,23 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/n/n_cyjh5hd.css';
+import '../../css/f/f-gkwqbhf.css';
+import '../../css/x/x6qq2eboo.css';
+import '../../css/w/wnapu8qtb.css';
+import '../../css/g/girg_dbof.css';
+import '../../css/j/j13r_0flp.css';
+import '../../css/y/yjoseyiwc.css';
+import '../../css/d/dc0hfx6zb.css';
+import '../../css/s/so_gjbc8q.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="n_cyjh5hd"><path class="f-gkwqbhf"/><path class="x6qq2eboo"/><path class="wnapu8qtb"/><path class="girg_dbof"/><path class="j13r_0flp"/><path class="yjoseyiwc"/><path class="dc0hfx6zb"/><path class="so_gjbc8q"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"fmicon:courthouse"} {...others} />);
+}
+
+export default Component;

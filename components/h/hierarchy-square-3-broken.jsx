@@ -1,0 +1,21 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/h/hntgybcog.css';
+import '../../css/u/u0ylfxpfu.css';
+import '../../css/x/xu_hsdf8l.css';
+import '../../css/o/oz4-nvb_h.css';
+import '../../css/e/e31u1ebin.css';
+import '../../css/l/laueg5_bc.css';
+import '../../css/w/w8cwwacdn.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="u0ylfxpfu"/><path class="xu_hsdf8l"/><path class="oz4-nvb_h"/><path class="e31u1ebin"/><path class="laueg5_bc"/><path class="w8cwwacdn"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"fmicon:hierarchy-square-3-broken"} {...others} />);
+}
+
+export default Component;

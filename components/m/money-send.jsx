@@ -1,0 +1,20 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/h/hntgybcog.css';
+import '../../css/p/pydbh-b2j.css';
+import '../../css/e/eejdtzbtg.css';
+import '../../css/q/qw615ibbd.css';
+import '../../css/t/t06n-6bpb.css';
+import '../../css/r/r0t3nyc4v.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="hntgybcog"><path class="pydbh-b2j"/><path class="eejdtzbtg"/><path class="qw615ibbd"/><path class="t06n-6bpb"/><path class="r0t3nyc4v"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"fmicon:money-send"} {...others} />);
+}
+
+export default Component;

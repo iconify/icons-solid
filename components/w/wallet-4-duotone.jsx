@@ -1,0 +1,26 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+import '../../css/f/ft5dv1b6b.css';
+import '../../css/j/juun-ro-h.css';
+import '../../css/o/or1h80qbm.css';
+import '../../css/e/e7wxk9hox.css';
+import '../../css/l/l1wc7-7_s.css';
+import '../../css/r/rra49seoe.css';
+import '../../css/c/c88r7rexz.css';
+import '../../css/k/kqhu44lve.css';
+import '../../css/d/dxome2a-f.css';
+import '../../css/m/mrr4o7bfo.css';
+import '../../css/g/gxoeqobda.css';
+import '../../css/l/ltm-b0sqm.css';
+
+const viewBox = {"width":24,"height":24};
+const content = `<g class="ft5dv1b6b"><g class="juun-ro-h"><path class="or1h80qbm"/><path class="e7wxk9hox"/><path class="l1wc7-7_s"/><path class="rra49seoe"/><path class="c88r7rexz"/></g><path class="kqhu44lve"/><path class="dxome2a-f"/><path class="mrr4o7bfo"/><path class="gxoeqobda"/><path class="ltm-b0sqm"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"fmicon:wallet-4-duotone"} {...others} />);
+}
+
+export default Component;

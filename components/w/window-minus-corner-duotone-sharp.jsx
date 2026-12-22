@@ -12,14 +12,14 @@ const content = `<style>.ft5dv1b6b {
   d: path("M21 4v4H3V4Z");
 }
 
-.vxwl3tf1e {
+.nfdqneq0p {
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M3 8V4h18v4M8 20H3V8m0 0h18m-8 8h8");
+  d: path("M11.535 20H3V4h18v9M3 8h18m-6 9h6");
 }
-</style><g class="ft5dv1b6b"><path class="glx2tvjnt"/><path class="vxwl3tf1e"/></g>`;
+</style><g class="ft5dv1b6b"><path class="glx2tvjnt"/><path class="nfdqneq0p"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

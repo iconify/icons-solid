@@ -15,10 +15,10 @@ const content = `<style>.dax2p4b0u {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.sniojv7el {
-  d: path("M11 21H4V9h16v2M8 9V7a4 4 0 1 1 8 0v2");
+.x7omo99up {
+  d: path("M11.536 21H4V9h16v3M8 9V7a4 4 0 0 1 8 0v2");
 }
-</style><g class="nrj6p8qat"><path class="dax2p4b0u"/><path class="sniojv7el"/></g>`;
+</style><g class="nrj6p8qat"><path class="dax2p4b0u"/><path class="x7omo99up"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

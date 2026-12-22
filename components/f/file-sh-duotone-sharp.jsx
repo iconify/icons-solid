@@ -1,0 +1,31 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+
+const viewBox = {"width":24,"height":24};
+const content = `<style>.ft5dv1b6b {
+  fill: none;
+}
+
+.onfltkbxg {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M5 3h8l.034.034q-.01-.01-.022-.004a.02.02 0 0 0-.012.018V9h5.952a.02.02 0 0 0 .018-.012q.006-.012-.004-.022L19 9v2H5Z");
+}
+
+.rq5jr5qes {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M5 11V3h8m6 6v2m-6-8l6 6m-6-6v6h6m-9 6H8c-2.667 0-2.667 3 0 3s2.667 3 0 3H6m8-6v6m4-6v6m-4-3h4");
+}
+</style><g class="ft5dv1b6b"><path class="onfltkbxg"/><path class="rq5jr5qes"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"coolicons:file-sh-duotone-sharp"} {...others} />);
+}
+
+export default Component;

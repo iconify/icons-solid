@@ -7,10 +7,6 @@ const content = `<style>.fhclqv_fm {
   d: path("M14 17a3 3 0 1 0 6 0a3 3 0 0 0-6 0m3-3v-1m2.598 2.5l.866-.5m-.866 3.5l.866.5M17 20v1m-2.598-2.5l-.866.5m.866-3.5l-.866-.5");
 }
 
-.n--a33byg {
-  d: path("M9 17H7l-4 4V3h18v6");
-}
-
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -18,7 +14,11 @@ const content = `<style>.fhclqv_fm {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="fhclqv_fm"/><path class="n--a33byg"/></g>`;
+
+.o-0_3zbwr {
+  d: path("M9.537 17H7l-4 4V3h18v7.114");
+}
+</style><g class="nrj6p8qat"><path class="fhclqv_fm"/><path class="o-0_3zbwr"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

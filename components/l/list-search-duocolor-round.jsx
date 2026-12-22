@@ -14,11 +14,11 @@ const content = `<style>.nrj6p8qat {
   d: path("M3 6h11M3 11h6m-6 5h6");
 }
 
-.v3qjartne {
+.teehkgbxg {
   stroke-opacity: 0.4;
-  d: path("M14 13a2.828 2.828 0 1 1 4 4a2.828 2.828 0 0 1-4-4m4 4l3 3");
+  d: path("M14 13a2.828 2.828 0 1 1 4 4a2.828 2.828 0 0 1-4-4m4 4l2 2");
 }
-</style><g class="nrj6p8qat"><path class="v3qjartne"/><path class="o68mngblt"/></g>`;
+</style><g class="nrj6p8qat"><path class="teehkgbxg"/><path class="o68mngblt"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

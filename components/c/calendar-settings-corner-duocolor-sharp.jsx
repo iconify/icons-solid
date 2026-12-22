@@ -2,13 +2,13 @@ import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
 
 const viewBox = {"width":24,"height":24};
-const content = `<style>.fhclqv_fm {
-  stroke-opacity: 0.4;
-  d: path("M14 17a3 3 0 1 0 6 0a3 3 0 0 0-6 0m3-3v-1m2.598 2.5l.866-.5m-.866 3.5l.866.5M17 20v1m-2.598-2.5l-.866.5m.866-3.5l-.866-.5");
+const content = `<style>.c1vwysb0n {
+  d: path("M9.664 21H4V5h16v4.017M4 9h16M8 3v2m8-2v2");
 }
 
-.g4njagb-z {
-  d: path("M9 21H4V5h16v4M8 3v2m8-2v2M4 9h16");
+.fhclqv_fm {
+  stroke-opacity: 0.4;
+  d: path("M14 17a3 3 0 1 0 6 0a3 3 0 0 0-6 0m3-3v-1m2.598 2.5l.866-.5m-.866 3.5l.866.5M17 20v1m-2.598-2.5l-.866.5m.866-3.5l-.866-.5");
 }
 
 .nrj6p8qat {
@@ -18,7 +18,7 @@ const content = `<style>.fhclqv_fm {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="fhclqv_fm"/><path class="g4njagb-z"/></g>`;
+</style><g class="nrj6p8qat"><path class="fhclqv_fm"/><path class="c1vwysb0n"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

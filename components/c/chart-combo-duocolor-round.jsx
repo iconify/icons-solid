@@ -6,11 +6,6 @@ const content = `<style>.fi2r0pf6n {
   d: path("M7 16v4m6-6v6m6-8v8M3 4v12a4 4 0 0 0 4 4h14");
 }
 
-.k9m2c6bjq {
-  stroke-opacity: 0.4;
-  d: path("m3 11l4-4c1.163-1.163 3.256-1.163 5 0s3.837 1.163 5 0l4-4");
-}
-
 .nrj6p8qat {
   fill: none;
   stroke: currentColor;
@@ -18,7 +13,12 @@ const content = `<style>.fi2r0pf6n {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="k9m2c6bjq"/><path class="fi2r0pf6n"/></g>`;
+
+.pedfumbts {
+  stroke-opacity: 0.4;
+  d: path("m3 11l3.681-3.681a4 4 0 0 1 5.047-.5l.544.362a4 4 0 0 0 5.047-.5L21 3");
+}
+</style><g class="nrj6p8qat"><path class="pedfumbts"/><path class="fi2r0pf6n"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

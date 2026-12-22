@@ -7,8 +7,8 @@ const content = `<style>.a-l11-55q {
   d: path("M7 3c0 2 2 4 4 4c-2 0-4 2-4 4c0-2-2-4-4-4c2 0 4-2 4-4");
 }
 
-.a2aw25o1n {
-  d: path("m12 12l9 3l-3 1l2 2l-2 2l-2-2l-1 3z");
+.jucsgzb4z {
+  d: path("m12 12l9 3l-4 2l-2 4z");
 }
 
 .nrj6p8qat {
@@ -18,7 +18,7 @@ const content = `<style>.a-l11-55q {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="a-l11-55q"/><path class="a2aw25o1n"/></g>`;
+</style><g class="nrj6p8qat"><path class="a-l11-55q"/><path class="jucsgzb4z"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

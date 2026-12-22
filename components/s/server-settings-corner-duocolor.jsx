@@ -2,7 +2,11 @@ import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
 
 const viewBox = {"width":24,"height":24};
-const content = `<style>.fhclqv_fm {
+const content = `<style>.bmv83ib7z {
+  d: path("M12.466 10H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2c0 .695-.354 1.307-.892 1.665M9.537 20H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2h4.537M7 7zm0 10z");
+}
+
+.fhclqv_fm {
   stroke-opacity: 0.4;
   d: path("M14 17a3 3 0 1 0 6 0a3 3 0 0 0-6 0m3-3v-1m2.598 2.5l.866-.5m-.866 3.5l.866.5M17 20v1m-2.598-2.5l-.866.5m.866-3.5l-.866-.5");
 }
@@ -14,11 +18,7 @@ const content = `<style>.fhclqv_fm {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-
-.pdd69nhds {
-  d: path("M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm6 14H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 2-2h4M7 7h.01M7 17h.01");
-}
-</style><g class="nrj6p8qat"><path class="fhclqv_fm"/><path class="pdd69nhds"/></g>`;
+</style><g class="nrj6p8qat"><path class="fhclqv_fm"/><path class="bmv83ib7z"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

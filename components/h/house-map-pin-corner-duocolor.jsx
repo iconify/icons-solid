@@ -7,8 +7,8 @@ const content = `<style>.a1mbuxbpb {
   d: path("M17 21c-1.5-1-3-3-3-5a3 3 0 0 1 6 0c0 2-1.5 4-3 5m0-5h.01");
 }
 
-.ggg8arb0z {
-  d: path("M8 21H6a2 2 0 0 1-2-2v-8.092a2 2 0 0 1 .683-1.506l6-5.25a2 2 0 0 1 2.634 0L17.714 8");
+.ifrqi_mmh {
+  d: path("M10.983 21H6a2 2 0 0 1-2-2v-8.092c0-.577.249-1.126.683-1.506l6-5.25a2 2 0 0 1 2.634 0L18 8.257");
 }
 
 .nrj6p8qat {
@@ -18,7 +18,7 @@ const content = `<style>.a1mbuxbpb {
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
-</style><g class="nrj6p8qat"><path class="a1mbuxbpb"/><path class="ggg8arb0z"/></g>`;
+</style><g class="nrj6p8qat"><path class="a1mbuxbpb"/><path class="ifrqi_mmh"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

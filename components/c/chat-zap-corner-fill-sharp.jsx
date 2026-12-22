@@ -1,0 +1,18 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+
+const viewBox = {"width":24,"height":24};
+const content = `<style>.vt8zosbir {
+  fill: currentColor;
+  d: path("m16.875 12.875l-3 3a2.94 2.94 0 0 0-.784 1.374a1 1 0 0 1-.969.751H7.414l-3.707 3.707A1 1 0 0 1 2 21V3a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1v8.53a1 1 0 0 1-1.499.866a3 3 0 0 0-3.626.479m2.832 2.832L18.414 17H20a1.002 1.002 0 0 1 .707 1.707l-3 3a.999.999 0 1 1-1.414-1.414L17.586 19H16a1.002 1.002 0 0 1-.707-1.707l3-3a.999.999 0 1 1 1.414 1.414");
+}
+</style><path class="vt8zosbir"/>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"coolicons:chat-zap-corner-fill-sharp"} {...others} />);
+}
+
+export default Component;

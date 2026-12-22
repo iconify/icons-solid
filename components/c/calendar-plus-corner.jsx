@@ -2,15 +2,15 @@ import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
 
 const viewBox = {"width":24,"height":24};
-const content = `<style>.hfe8-eoxw {
+const content = `<style>.dd9l1nbgq {
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: var(--svg-stroke-width--2px, 2px);
-  d: path("M9 21H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2M8 3v2m8-2v2M4 9h16m-7 8h8m-4-4v8");
+  d: path("M11.535 21H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4.127M4 9h16M8 3v2m8-2v2m-1 13h6m-3-3v6");
 }
-</style><path class="hfe8-eoxw"/>`;
+</style><path class="dd9l1nbgq"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

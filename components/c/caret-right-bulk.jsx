@@ -2,12 +2,19 @@ import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
 
 const viewBox = {"width":24,"height":24};
-const content = `<style>.aib9ci-xo {
+const content = `<style>.cuyn6tgcc {
   fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("m10.707 7.293l4 4a1 1 0 0 1 0 1.414l-4 4A1 1 0 0 1 9 16V8a1.002 1.002 0 0 1 1.707-.707");
 }
-</style><path class="aib9ci-xo"/>`;
+
+.llforacmm {
+  d: path("M9 9a1.416 1.416 0 0 1 2.414-1L14 10.586a2 2 0 0 1 0 2.828L11.414 16A1.416 1.416 0 0 1 9 15Zm2 4.586L12.586 12L11 10.414Z");
+}
+
+.mlzr9ubzs {
+  fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
+  d: path("M9 15V9a1.416 1.416 0 0 1 2.414-1L14 10.586a2 2 0 0 1 0 2.828L11.414 16A1.416 1.416 0 0 1 9 15");
+}
+</style><g class="cuyn6tgcc"><path class="mlzr9ubzs"/><path class="llforacmm"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

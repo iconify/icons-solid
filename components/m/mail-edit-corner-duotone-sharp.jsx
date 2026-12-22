@@ -6,6 +6,12 @@ const content = `<style>.ft5dv1b6b {
   fill: none;
 }
 
+.tiv3o3wyn {
+  fill: currentColor;
+  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
+  d: path("M15.353 11c-.069.048-.126.109-.185.168l-4 4A4 4 0 0 0 10 18v1H3V5h18v6ZM14 18l4-4l3 3l-4 4h-3Z");
+}
+
 .wf8-v6ewi {
   stroke: currentColor;
   stroke-linecap: round;
@@ -13,13 +19,7 @@ const content = `<style>.ft5dv1b6b {
   stroke-width: var(--svg-stroke-width--2px, 2px);
   d: path("M10 19H3V5h18v6M3 5l6 6h6l6-6m-7 16v-3l4-4l3 3l-4 4Z");
 }
-
-.x64n-hb5o {
-  fill: currentColor;
-  fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M3 5h18v6H10v8H3Zm11 16v-3l4-4l3 3l-4 4Z");
-}
-</style><g class="ft5dv1b6b"><path class="x64n-hb5o"/><path class="wf8-v6ewi"/></g>`;
+</style><g class="ft5dv1b6b"><path class="tiv3o3wyn"/><path class="wf8-v6ewi"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

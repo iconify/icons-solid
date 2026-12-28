@@ -16,8 +16,7 @@ const content = `<style>.beaf9ac8r {
   d: path("M14.25 9.75L16.5 12l-6.75 6.75L12 21l9-9l-2.25-2.25z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -25,7 +24,7 @@ const content = `<style>.beaf9ac8r {
   fill: var(--svg-color--000, #000);
   d: path("m12 3l-9 9l4.5 4.5l2.25-2.25L7.5 12l6.75-6.75z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="beaf9ac8r"/><path class="yncdsfrgo"/><path class="ph05zkbgg"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="beaf9ac8r"/><path class="yncdsfrgo"/><path class="ph05zkbgg"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

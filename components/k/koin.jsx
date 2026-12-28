@@ -19,7 +19,7 @@ const content = `<style>.fmghfge-q {
 .vpo0__utv {
   d: path("M11.5 12.2L4.26 8.127l.436-.74L12 11.5l7.13-4.11l.435.73L12.5 12.2v8.165h-1z");
 }
-</style><g class="fmghfge-q"><path clip-rule="evenodd" class="vh3m3-7kz"/><path clip-rule="evenodd" class="jwljmub1m"/><path class="vpo0__utv"/></g>`;
+</style><g class="fmghfge-q"><path class="vh3m3-7kz"/><path class="jwljmub1m"/><path class="vpo0__utv"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

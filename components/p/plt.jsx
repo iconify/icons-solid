@@ -35,7 +35,7 @@ const content = `<style>.ax9apsxxm {
 .uah_lgcrl {
   fill: var(--svg-color--0a3957, #0a3957);
 }
-</style><g class="uah_lgcrl"><path clip-rule="evenodd" class="ax9apsxxm"/><path class="drxm5c10h"/><path class="hc45jf7sk"/><path class="qug-st8_k"/><path class="q5xjt6b9v"/><path class="c6f5wwpwy"/><path clip-rule="evenodd" class="d53f8acgz"/></g>`;
+</style><g class="uah_lgcrl"><path class="ax9apsxxm"/><path class="drxm5c10h"/><path class="hc45jf7sk"/><path class="qug-st8_k"/><path class="q5xjt6b9v"/><path class="c6f5wwpwy"/><path class="d53f8acgz"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

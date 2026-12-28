@@ -14,7 +14,7 @@ const content = `<style>.j--emubqk {
 .qexzhgbow {
   fill: var(--svg-color--621efd, #621efd);
 }
-</style><g class="qexzhgbow"><path class="pp_ay-bmb"/><path clip-rule="evenodd" class="j--emubqk"/></g>`;
+</style><g class="qexzhgbow"><path class="pp_ay-bmb"/><path class="j--emubqk"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

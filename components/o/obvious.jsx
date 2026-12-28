@@ -14,7 +14,7 @@ const content = `<style>.ffythjb8b {
   fill-rule: evenodd;
   d: path("m21 6.114l-2.978-.524l-1.08 9.003l1.986.35zm-3.765 12.617a1.258 1.258 0 1 0 .438-2.477a1.258 1.258 0 1 0-.438 2.477");
 }
-</style><g class="ffythjb8b"><path class="m4g1i74xy"/><path clip-rule="evenodd" class="vzoeihbev"/></g>`;
+</style><g class="ffythjb8b"><path class="m4g1i74xy"/><path class="vzoeihbev"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

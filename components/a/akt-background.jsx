@@ -17,8 +17,7 @@ const content = `<style>.d4_9rwbnv {
   opacity: var(--svg-opacity--0-6, 0.6);
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -31,7 +30,7 @@ const content = `<style>.d4_9rwbnv {
   fill: var(--svg-color--db4533, #db4533);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="zlmf_4bsz"/><path class="heh1scb-o"/><path class="tg6x7a8of"/><path class="d4_9rwbnv"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="zlmf_4bsz"/><path class="heh1scb-o"/><path class="tg6x7a8of"/><path class="d4_9rwbnv"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

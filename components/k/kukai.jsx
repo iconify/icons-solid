@@ -14,7 +14,7 @@ const content = `<style>.h0dqwzvmd {
   fill: var(--svg-color--5963ff, #5963ff);
   fill-rule: evenodd;
 }
-</style><g clip-rule="evenodd" class="r4qc_abod"><path class="h0dqwzvmd"/><path class="i_anfsynt"/></g>`;
+</style><g class="r4qc_abod"><path class="h0dqwzvmd"/><path class="i_anfsynt"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

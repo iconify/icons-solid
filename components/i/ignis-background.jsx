@@ -11,8 +11,7 @@ const content = `<style>.ft5dv1b6b {
   d: path("M14.46 6.252L10.975 4l-2.667 6.736l1.707 3.11zm2.463 3.697l-2.03-3.438l-7.816 13.456h3.918zm-2.289 4.718L11.59 20l4.923-2.92z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -20,7 +19,7 @@ const content = `<style>.ft5dv1b6b {
   fill: var(--svg-color--f9c011, #f9c011);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="wn1kn-byg"/><path class="p4s02acbr"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="wn1kn-byg"/><path class="p4s02acbr"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -30,7 +30,7 @@ const content = `<style>.ft5dv1b6b {
 .vco-tx-dh {
   stop-color: var(--svg-color--10cbf2, #10cbf2);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGZEYqpcTU)" clip-rule="evenodd" class="pp25sxbkg"/><path fill="url(#SVGJuDqIePb)" class="qvvdf82jx"/><defs><linearGradient id="SVGZEYqpcTU" x1="12" x2="12" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop class="ongtq6b7v"/><stop offset="1" class="qzrx81bex"/></linearGradient><linearGradient id="SVGJuDqIePb" x1="16.221" x2="16.221" y1="8.073" y2="16.691" gradientUnits="userSpaceOnUse"><stop class="vco-tx-dh"/><stop offset="1" class="s6b2avbaj"/></linearGradient></defs></g>`;
+</style><g class="ft5dv1b6b"><path fill="url(#SVGZEYqpcTU)" class="pp25sxbkg"/><path fill="url(#SVGJuDqIePb)" class="qvvdf82jx"/><defs><linearGradient id="SVGZEYqpcTU" x1="12" x2="12" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop class="ongtq6b7v"/><stop offset="1" class="qzrx81bex"/></linearGradient><linearGradient id="SVGJuDqIePb" x1="16.221" x2="16.221" y1="8.073" y2="16.691" gradientUnits="userSpaceOnUse"><stop class="vco-tx-dh"/><stop offset="1" class="s6b2avbaj"/></linearGradient></defs></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

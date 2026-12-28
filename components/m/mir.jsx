@@ -21,7 +21,7 @@ const content = `<style>.ft5dv1b6b {
   fill: var(--svg-color--0061fe, #0061fe);
   d: path("m20.727 7.67l-7.636 3.78v2.271l2.727-1.317v4.753l-2.727 1.336v2.252l7.636-4.027v-2.233l-2.182 1.278V11.01l2.182-1.145z");
 }
-</style><g class="ft5dv1b6b"><path clip-rule="evenodd" class="mfs0t3ixa"/><path class="oez7modxj"/><path class="zb5ew2slh"/></g>`;
+</style><g class="ft5dv1b6b"><path class="mfs0t3ixa"/><path class="oez7modxj"/><path class="zb5ew2slh"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

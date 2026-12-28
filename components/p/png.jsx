@@ -21,7 +21,7 @@ const content = `<style>.ft5dv1b6b {
   fill: var(--svg-color--ffc800, #ffc800);
   d: path("M15.192 7.235h1.573l1.058 3.277l-2.779 2.017l-2.34-1.71l2.954-2.144zm-2.927 1.731l2.382-1.731l.397 1.233l-2.78 2.018V8.96zm2.774 4.204l-2.769-2.012h-.005v4.055l2.78-2.022zm-2.774 2.694l2.266-1.646l.513 1.588l-2.78 2.017V15.86z");
 }
-</style><g class="ft5dv1b6b"><path class="ojlt7ig2q"/><path class="pzuw1cnfo"/><path clip-rule="evenodd" class="m_eayl2pg"/></g>`;
+</style><g class="ft5dv1b6b"><path class="ojlt7ig2q"/><path class="pzuw1cnfo"/><path class="m_eayl2pg"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

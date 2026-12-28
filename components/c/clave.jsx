@@ -26,7 +26,7 @@ const content = `<style>.bi12bsetm {
   fill: var(--svg-color--08adcc, #08adcc);
   d: path("M14.645 3.501c1.745-1.033 3.97-.415 4.97 1.362l-1.066.619l1.067-.62c.995 1.77.41 4.037-1.328 5.066l-8.926 5.286c-1.745 1.033-3.971.415-4.971-1.362c-.996-1.769-.41-4.037 1.328-5.066zm2.837 2.6a1.154 1.154 0 0 0-1.6-.444l-8.925 5.285l-.607-1.057l.607 1.057a1.243 1.243 0 0 0-.433 1.672a1.154 1.154 0 0 0 1.6.444l8.925-5.285a1.243 1.243 0 0 0 .433-1.672l1.052-.61z");
 }
-</style><g clip-rule="evenodd" class="bi12bsetm"><path class="ma3uu5i5k"/><path class="p9rfrybpk"/><path class="k9pd4oeha"/><path class="p1uu2abrr"/></g>`;
+</style><g class="bi12bsetm"><path class="ma3uu5i5k"/><path class="p9rfrybpk"/><path class="k9pd4oeha"/><path class="p1uu2abrr"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -23,7 +23,7 @@ const content = `<style>.ahrvq_rny {
 .ziba_5bga {
   stop-color: var(--svg-color--9bdaf6, #9bdaf6);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVG75WcibAW)" class="k-ib0dqzg"/><path clip-rule="evenodd" class="ahrvq_rny"/><defs><linearGradient id="SVG75WcibAW" x1="4.498" x2="20.232" y1="19.5" y2="4.125" gradientUnits="userSpaceOnUse"><stop class="arfc7ebgj"/><stop offset="1" class="ziba_5bga"/></linearGradient></defs></g>`;
+</style><g class="ft5dv1b6b"><path fill="url(#SVG75WcibAW)" class="k-ib0dqzg"/><path class="ahrvq_rny"/><defs><linearGradient id="SVG75WcibAW" x1="4.498" x2="20.232" y1="19.5" y2="4.125" gradientUnits="userSpaceOnUse"><stop class="arfc7ebgj"/><stop offset="1" class="ziba_5bga"/></linearGradient></defs></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

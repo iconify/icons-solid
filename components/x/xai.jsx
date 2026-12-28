@@ -7,7 +7,7 @@ const content = `<style>.ydwd7ibnq {
   fill-rule: evenodd;
   d: path("M15.669 16.716H8.332l2.614-4.53L9.17 9.11L3 19.794h18L12 4.206l-1.777 3.078z");
 }
-</style><path clip-rule="evenodd" class="ydwd7ibnq"/>`;
+</style><path class="ydwd7ibnq"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

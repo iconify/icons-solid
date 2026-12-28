@@ -18,7 +18,7 @@ const content = `<style>.drdd56bfh {
 .lh5eq1bnz {
   d: path("M12 3.563a8.438 8.438 0 1 0 0 16.875a8.438 8.438 0 0 0 0-16.875M3 12a9 9 0 0 1 9-9a9 9 0 0 1 9 9a9 9 0 0 1-9 9a9 9 0 0 1-9-9");
 }
-</style><g class="drdd56bfh"><path clip-rule="evenodd" class="gnq9prb6g"/><path class="lh5eq1bnz"/><path class="igaculbht"/></g>`;
+</style><g class="drdd56bfh"><path class="gnq9prb6g"/><path class="lh5eq1bnz"/><path class="igaculbht"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

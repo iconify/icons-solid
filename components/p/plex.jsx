@@ -14,7 +14,7 @@ const content = `<style>.iap14e4fj {
 .xxdvmkadk {
   fill: var(--svg-color--f08296, #f08296);
 }
-</style><g class="xxdvmkadk"><path class="xr2zbcccf"/><path clip-rule="evenodd" class="iap14e4fj"/></g>`;
+</style><g class="xxdvmkadk"><path class="xr2zbcccf"/><path class="iap14e4fj"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -38,7 +38,7 @@ const content = `<style>.enp88gbmm {
 .uq_sro0zu {
   fill: var(--svg-color--112a8c, #112a8c);
 }
-</style><g class="uq_sro0zu"><path clip-rule="evenodd" class="lejlceb_y"/><path clip-rule="evenodd" class="fidj60bog"/><path clip-rule="evenodd" class="uic0-wr9b"/><path clip-rule="evenodd" class="enp88gbmm"/><path clip-rule="evenodd" class="pgydynbmk"/><path class="h0j_7b95x"/><path class="qbtqeffqr"/></g>`;
+</style><g class="uq_sro0zu"><path class="lejlceb_y"/><path class="fidj60bog"/><path class="uic0-wr9b"/><path class="enp88gbmm"/><path class="pgydynbmk"/><path class="h0j_7b95x"/><path class="qbtqeffqr"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

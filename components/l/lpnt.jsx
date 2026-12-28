@@ -16,7 +16,7 @@ const content = `<style>.ft5dv1b6b {
   fill: var(--svg-color--141b30, #141b30);
   d: path("M5.4 3H21v15.6l-3.6-3.3V6.6H8.7z");
 }
-</style><g class="ft5dv1b6b"><path class="xznn5_baa"/><path clip-rule="evenodd" class="vbquwab2j"/></g>`;
+</style><g class="ft5dv1b6b"><path class="xznn5_baa"/><path class="vbquwab2j"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

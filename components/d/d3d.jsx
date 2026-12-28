@@ -36,7 +36,7 @@ const content = `<style>.a3u4no1du {
   fill: var(--svg-color--87c9eb, #87c9eb);
   d: path("M15.633 17.291H8.44l-1.697 2.122L12.093 21l5.182-1.587z");
 }
-</style><g class="ft5dv1b6b"><path class="a995obcgw"/><path class="rco8feb6s"/><path class="t9bhgkb2j"/><path class="g8p1pjb2t"/><path class="a3u4no1du"/><path clip-rule="evenodd" class="phtmq-3fx"/></g>`;
+</style><g class="ft5dv1b6b"><path class="a995obcgw"/><path class="rco8feb6s"/><path class="t9bhgkb2j"/><path class="g8p1pjb2t"/><path class="a3u4no1du"/><path class="phtmq-3fx"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

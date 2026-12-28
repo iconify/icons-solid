@@ -21,7 +21,7 @@ const content = `<style>.bi12bsetm {
   fill: var(--svg-color--32c67f, #32c67f);
   d: path("m17.624 17.906l1.687-.844l1.084-2.008l.3-1.688v-.39l-1.248.527l-.88 2.878zm-9.123 1.148l.144.788l.844.301l1.905.085l-.98-.728z");
 }
-</style><g clip-rule="evenodd" class="bi12bsetm"><path class="rz4-c2biz"/><path class="vgizghbgz"/><path class="gupteqzqj"/></g>`;
+</style><g class="bi12bsetm"><path class="rz4-c2biz"/><path class="vgizghbgz"/><path class="gupteqzqj"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

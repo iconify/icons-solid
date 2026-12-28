@@ -32,7 +32,7 @@ const content = `<style>.ck6zydb8k {
   fill: var(--svg-color--ffb133, #ffb133);
   d: path("m14.829 9.942l-1.029.515v.514l.515-.257v2.828h.514z");
 }
-</style><g class="ft5dv1b6b"><path class="ck6zydb8k"/><path class="vb40uxbxr"/><path clip-rule="evenodd" class="qbqkgacug"/><path class="ygrtfmbun"/><path clip-rule="evenodd" class="eiw9zwbkk"/></g>`;
+</style><g class="ft5dv1b6b"><path class="ck6zydb8k"/><path class="vb40uxbxr"/><path class="qbqkgacug"/><path class="ygrtfmbun"/><path class="eiw9zwbkk"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

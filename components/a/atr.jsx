@@ -10,7 +10,7 @@ const content = `<style>.hlloqqbhf {
   fill-rule: evenodd;
   d: path("M15.6 12.066V12a6.3 6.3 0 1 0-6.3 6.3h6.3z");
 }
-</style><path clip-rule="evenodd" class="oiinevb8g"/><path class="hlloqqbhf"/>`;
+</style><path class="oiinevb8g"/><path class="hlloqqbhf"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

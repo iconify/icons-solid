@@ -22,7 +22,7 @@ const content = `<style>.ft5dv1b6b {
 .xxyb1jwcz {
   stop-color: var(--svg-color--5e9afe, #5e9afe);
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGLJNmnbWt)" clip-rule="evenodd" class="q1wokqu6q"/><defs><linearGradient id="SVGLJNmnbWt" x1="4.787" x2="18.992" y1="7.923" y2="18.383" gradientUnits="userSpaceOnUse"><stop offset=".058" class="kucuuvb3c"/><stop offset=".306" class="xxyb1jwcz"/><stop offset=".819" class="pdtx7rblb"/></linearGradient></defs></g>`;
+</style><g class="ft5dv1b6b"><path fill="url(#SVGLJNmnbWt)" class="q1wokqu6q"/><defs><linearGradient id="SVGLJNmnbWt" x1="4.787" x2="18.992" y1="7.923" y2="18.383" gradientUnits="userSpaceOnUse"><stop offset=".058" class="kucuuvb3c"/><stop offset=".306" class="xxyb1jwcz"/><stop offset=".819" class="pdtx7rblb"/></linearGradient></defs></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

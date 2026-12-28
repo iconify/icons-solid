@@ -16,8 +16,7 @@ const content = `<style>.e124kab2p {
   d: path("M24 0H0v24h24z");
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
+.t_ev7s-sv {
   d: path("M0 0h24v24H0z");
 }
 
@@ -25,7 +24,7 @@ const content = `<style>.e124kab2p {
   fill: var(--svg-color--fff, #fff);
   d: path("m7.887 10.588l8.456-5.647l-1.143 9.883l-2.287-4.236z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path class="mumfproca"/><path class="e124kab2p"/><path class="v32vbobws"/></g><defs><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path class="mumfproca"/><path class="e124kab2p"/><path class="v32vbobws"/></g><defs><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

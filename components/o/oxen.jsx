@@ -7,7 +7,7 @@ const content = `<style>.gom_4pbjc {
   fill-rule: evenodd;
   d: path("M12 12L3 4.2h18zm0 0l-9 7.8h18z");
 }
-</style><path clip-rule="evenodd" class="gom_4pbjc"/>`;
+</style><path class="gom_4pbjc"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

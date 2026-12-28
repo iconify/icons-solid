@@ -26,7 +26,7 @@ const content = `<style>.bkvsnotvv {
 .um5-dn3hi {
   d: path("m6.5 10.75l1-.75v1.22h-.2l.2 1.5v2.26l-1-.86zm.51.25h.16v-.475l-.42.345v3.14l.5.43v-1.7zm10.24 3.01v-3.14l-.42-.35V11h.16l-.24 1.74v1.7z");
 }
-</style><g class="pde511gmx"><path class="hh3ha7bbs"/><path class="um5-dn3hi"/><path class="mvj8e4zxw"/><path class="d3lda_gvv"/><path clip-rule="evenodd" class="bkvsnotvv"/></g>`;
+</style><g class="pde511gmx"><path class="hh3ha7bbs"/><path class="um5-dn3hi"/><path class="mvj8e4zxw"/><path class="d3lda_gvv"/><path class="bkvsnotvv"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -16,7 +16,7 @@ const content = `<style>.b7060yb3t {
   fill: var(--svg-color--000, #000);
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><path class="mumfproca"/><path clip-rule="evenodd" class="b7060yb3t"/></g>`;
+</style><g class="ft5dv1b6b"><path class="mumfproca"/><path class="b7060yb3t"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

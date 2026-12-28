@@ -14,7 +14,7 @@ const content = `<style>.m9gwogbfs {
   fill: var(--svg-color--f24139, #f24139);
   fill-rule: evenodd;
 }
-</style><g clip-rule="evenodd" class="wpdx7obxw"><path class="m9gwogbfs"/><path class="t47ktnq7t"/></g>`;
+</style><g class="wpdx7obxw"><path class="m9gwogbfs"/><path class="t47ktnq7t"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

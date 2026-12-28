@@ -24,15 +24,14 @@ const content = `<style>.a3r7t6b6e {
   fill: none;
 }
 
-.py7ktqbvf {
-  fill: var(--svg-color--fff, #fff);
-  d: path("M0 0h24v24H0z");
-}
-
 .r4i437pya {
   d: path("M24 0H0v24h24z");
 }
-</style><g class="ft5dv1b6b"><g clip-path="url(#SVGHcSWxdhd)"><path fill="url(#SVG2MT9ltfP)" class="r4i437pya"/><path class="cd1az5btz"/><path class="a3r7t6b6e"/></g><defs><linearGradient id="SVG2MT9ltfP" x1="4" x2="20" y1="8.8" y2="15.54" gradientUnits="userSpaceOnUse"><stop class="ekadlobcu"/><stop offset="1" class="cqxfv7j9h"/></linearGradient><clipPath id="SVGHcSWxdhd"><path class="py7ktqbvf"/></clipPath></defs></g>`;
+
+.t_ev7s-sv {
+  d: path("M0 0h24v24H0z");
+}
+</style><g class="ft5dv1b6b"><g clip-path="url(#SVGGJ5CPOeH)"><path fill="url(#SVG2MT9ltfP)" class="r4i437pya"/><path class="cd1az5btz"/><path class="a3r7t6b6e"/></g><defs><linearGradient id="SVG2MT9ltfP" x1="4" x2="20" y1="8.8" y2="15.54" gradientUnits="userSpaceOnUse"><stop class="ekadlobcu"/><stop offset="1" class="cqxfv7j9h"/></linearGradient><clipPath id="SVGGJ5CPOeH"><path class="t_ev7s-sv"/></clipPath></defs></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

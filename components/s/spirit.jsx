@@ -36,7 +36,7 @@ const content = `<style>.ch-cjfbuk {
   fill: var(--svg-color--60e6c5, #60e6c5);
   d: path("M12.642 7.115h-.02a1.533 1.533 0 0 0-1.523 1.543a1.535 1.535 0 0 0 1.543 1.543z");
 }
-</style><g class="ft5dv1b6b"><path class="l6qoqqb6c"/><path class="p70fahuvl"/><path clip-rule="evenodd" class="gfqwd3stk"/><path class="oxfnrv6cx"/><path class="ch-cjfbuk"/><path class="tpl-9n9qj"/></g>`;
+</style><g class="ft5dv1b6b"><path class="l6qoqqb6c"/><path class="p70fahuvl"/><path class="gfqwd3stk"/><path class="oxfnrv6cx"/><path class="ch-cjfbuk"/><path class="tpl-9n9qj"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

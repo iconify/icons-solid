@@ -14,7 +14,7 @@ const content = `<style>.t9r777bqp {
 .xvlaghbkc {
   fill: var(--svg-color--7641e4, #7641e4);
 }
-</style><g class="xvlaghbkc"><path clip-rule="evenodd" class="t9r777bqp"/><path class="vx0de17_m"/></g>`;
+</style><g class="xvlaghbkc"><path class="t9r777bqp"/><path class="vx0de17_m"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

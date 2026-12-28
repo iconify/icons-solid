@@ -35,7 +35,7 @@ const content = `<style>.b2yboeb1i {
   stop-color: var(--svg-color--d9d9d9, #d9d9d9);
   stop-opacity: 0;
 }
-</style><g class="ft5dv1b6b"><path fill="url(#SVGsaJYxeTB)" class="vb7n012lj"/><path clip-rule="evenodd" class="i_xea3bkm"/><path clip-rule="evenodd" class="b2yboeb1i"/><path class="xozy74but"/><defs><linearGradient id="SVGsaJYxeTB" x1="12" x2="12" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop class="u9snfsb3v"/><stop offset="1" class="xtpkynb9n"/></linearGradient></defs></g>`;
+</style><g class="ft5dv1b6b"><path fill="url(#SVGsaJYxeTB)" class="vb7n012lj"/><path class="i_xea3bkm"/><path class="b2yboeb1i"/><path class="xozy74but"/><defs><linearGradient id="SVGsaJYxeTB" x1="12" x2="12" y1="3" y2="21" gradientUnits="userSpaceOnUse"><stop class="u9snfsb3v"/><stop offset="1" class="xtpkynb9n"/></linearGradient></defs></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

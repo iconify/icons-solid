@@ -18,7 +18,7 @@ const content = `<style>.jqhpftiun {
 .zixwfwklj {
   d: path("M18.617 7.236a1.059 1.059 0 1 0-.916-1.588h-7.555v1.058h7.555c.18.318.524.53.916.53");
 }
-</style><g class="nwwvvxbun"><path class="jqhpftiun"/><path class="zixwfwklj"/><path clip-rule="evenodd" class="ndjc70cpd"/></g>`;
+</style><g class="nwwvvxbun"><path class="jqhpftiun"/><path class="zixwfwklj"/><path class="ndjc70cpd"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

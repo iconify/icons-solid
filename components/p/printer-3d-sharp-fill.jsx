@@ -1,0 +1,30 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+
+const viewBox = {"width":24,"height":24};
+const content = `<style>.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.inpdkdbih {
+  d: path("M1 4L8 4M16 4L23 4M7 14L17 14M5 18L19 18M3 22L21 22");
+}
+
+.uvo52kblz {
+  fill: currentColor;
+  d: path("M7 2C7 1.4477 7.4477 1 8 1L16 1C16.5523 1 17 1.4477 17 2L17 7C17 7.2652 16.8946 7.5196 16.7071 7.7071L13.7071 10.7071C13.5196 10.8946 13.2652 11 13 11L11 11C10.7348 11 10.4804 10.8946 10.2929 10.7071L7.2929 7.7071C7.1054 7.5196 7 7.2652 7 7Z");
+  stroke: none;
+}
+</style><g class="gp_8x1bzb"><path class="uvo52kblz"/><path class="inpdkdbih"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"keyline-icons:printer-3d-sharp-fill"} {...others} />);
+}
+
+export default Component;

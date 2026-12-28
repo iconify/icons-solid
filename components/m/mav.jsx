@@ -4,7 +4,7 @@ import '../../css/j/jhdm0f4my.css';
 import '../../css/n/nzkrizz9p.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="jhdm0f4my"/><path clip-rule="evenodd" class="nzkrizz9p"/>`;
+const content = `<path class="jhdm0f4my"/><path class="nzkrizz9p"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -4,7 +4,7 @@ import '../../css/u/u1okqdbgr.css';
 import '../../css/b/bq-mafblk.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="u1okqdbgr"/><path clip-rule="evenodd" class="bq-mafblk"/>`;
+const content = `<path class="u1okqdbgr"/><path class="bq-mafblk"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

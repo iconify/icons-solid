@@ -4,7 +4,7 @@ import '../../css/v/vunaabcms.css';
 import '../../css/o/om-jm0bjh.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="vunaabcms"/><path clip-rule="evenodd" class="om-jm0bjh"/>`;
+const content = `<path class="vunaabcms"/><path class="om-jm0bjh"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

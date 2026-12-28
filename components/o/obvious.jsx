@@ -4,7 +4,7 @@ import '../../css/o/oq5wtgblw.css';
 import '../../css/c/cxplgm_hu.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="oq5wtgblw"/><path clip-rule="evenodd" class="cxplgm_hu"/>`;
+const content = `<path class="oq5wtgblw"/><path class="cxplgm_hu"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -16,7 +16,7 @@ import '../../css/x/xorh30ljw.css';
 import '../../css/z/zmh7bcc2d.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="dphv60h7h"/><path clip-rule="evenodd" class="srykkpq9u"/><path class="oxnjm2b3u"/><path class="g4czenbee"/><path clip-rule="evenodd" class="te6h-tsln"/><path class="dvrewt_5v"/><path class="bt_jxnbqb"/><path class="nwx4v1b9u"/><path class="zekdmgzly"/><path class="rzjaw5bdc"/><path class="ziilajb9s"/><path class="h26ojobwj"/><path class="xorh30ljw"/><path class="zmh7bcc2d"/>`;
+const content = `<path class="dphv60h7h"/><path class="srykkpq9u"/><path class="oxnjm2b3u"/><path class="g4czenbee"/><path class="te6h-tsln"/><path class="dvrewt_5v"/><path class="bt_jxnbqb"/><path class="nwx4v1b9u"/><path class="zekdmgzly"/><path class="rzjaw5bdc"/><path class="ziilajb9s"/><path class="h26ojobwj"/><path class="xorh30ljw"/><path class="zmh7bcc2d"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

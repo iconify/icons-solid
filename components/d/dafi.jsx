@@ -4,7 +4,7 @@ import '../../css/h/hz66p41ba.css';
 import '../../css/x/xdb4trbrm.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="hz66p41ba"/><path class="xdb4trbrm"/>`;
+const content = `<path class="hz66p41ba"/><path class="xdb4trbrm"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

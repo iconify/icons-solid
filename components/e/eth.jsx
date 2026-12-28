@@ -6,7 +6,7 @@ import '../../css/j/jv7_enpyu.css';
 import '../../css/i/inlew3bgh.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="dor-qnbot"/><path class="uzfziisgz"/><path clip-rule="evenodd" class="jv7_enpyu"/><path clip-rule="evenodd" class="inlew3bgh"/>`;
+const content = `<path class="dor-qnbot"/><path class="uzfziisgz"/><path class="jv7_enpyu"/><path class="inlew3bgh"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

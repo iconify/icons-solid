@@ -4,7 +4,7 @@ import '../../css/r/r7ejribor.css';
 import '../../css/u/urh8tubap.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="r7ejribor"/><path class="urh8tubap"/>`;
+const content = `<path class="r7ejribor"/><path class="urh8tubap"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

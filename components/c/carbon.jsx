@@ -4,7 +4,7 @@ import '../../css/q/qapg4nbep.css';
 import '../../css/t/ttfe232er.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="qapg4nbep"/><path class="ttfe232er"/>`;
+const content = `<path class="qapg4nbep"/><path class="ttfe232er"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

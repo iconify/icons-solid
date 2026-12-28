@@ -5,7 +5,7 @@ import '../../css/w/wvvun6bpf.css';
 import '../../css/g/gvgpw_b_r.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="wvvun6bpf"/><path class="gvgpw_b_r"/></g>`;
+const content = `<g class="n1lsf0bnc"><path class="wvvun6bpf"/><path class="gvgpw_b_r"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

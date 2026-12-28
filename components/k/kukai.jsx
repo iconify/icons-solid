@@ -5,7 +5,7 @@ import '../../css/h/h0dqwzvmd.css';
 import '../../css/i/i_anfsynt.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="h0dqwzvmd"/><path class="i_anfsynt"/></g>`;
+const content = `<g class="n1lsf0bnc"><path class="h0dqwzvmd"/><path class="i_anfsynt"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

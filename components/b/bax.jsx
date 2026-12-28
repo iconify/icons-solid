@@ -5,7 +5,7 @@ import '../../css/l/lggenxbcp.css';
 import '../../css/w/welf67bgc.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<g clip-rule="evenodd" class="n1lsf0bnc"><path class="lggenxbcp"/><path class="welf67bgc"/></g>`;
+const content = `<g class="n1lsf0bnc"><path class="lggenxbcp"/><path class="welf67bgc"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

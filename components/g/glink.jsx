@@ -4,7 +4,7 @@ import '../../css/m/mq601vtik.css';
 import '../../css/o/om7fi_u-e.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="mq601vtik"/><path class="om7fi_u-e"/>`;
+const content = `<path class="mq601vtik"/><path class="om7fi_u-e"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

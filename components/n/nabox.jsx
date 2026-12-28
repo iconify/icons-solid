@@ -4,7 +4,7 @@ import '../../css/t/tgyn-qbco.css';
 import '../../css/i/i700k7_wg.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="tgyn-qbco"/><path clip-rule="evenodd" class="i700k7_wg"/>`;
+const content = `<path class="tgyn-qbco"/><path class="i700k7_wg"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

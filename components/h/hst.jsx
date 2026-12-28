@@ -4,7 +4,7 @@ import '../../css/o/ob6w07hra.css';
 import '../../css/w/webixmbuy.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="ob6w07hra"/><path clip-rule="evenodd" class="webixmbuy"/>`;
+const content = `<path class="ob6w07hra"/><path class="webixmbuy"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -9,7 +9,7 @@ import '../../css/x/x3-m8017m.css';
 import '../../css/a/ao7h66b-s.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="kjy2ryjzl"/><path clip-rule="evenodd" class="hq43cullj"/><path class="jbb-0kbnw"/><path class="t2alqib1v"/><path clip-rule="evenodd" class="i-2p8-bai"/><path class="x3-m8017m"/><path class="ao7h66b-s"/>`;
+const content = `<path class="kjy2ryjzl"/><path class="hq43cullj"/><path class="jbb-0kbnw"/><path class="t2alqib1v"/><path class="i-2p8-bai"/><path class="x3-m8017m"/><path class="ao7h66b-s"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -4,7 +4,7 @@ import '../../css/i/i5_3hdchp.css';
 import '../../css/v/vlf_obbzr.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="i5_3hdchp"/><path class="vlf_obbzr"/>`;
+const content = `<path class="i5_3hdchp"/><path class="vlf_obbzr"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

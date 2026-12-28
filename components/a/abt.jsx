@@ -4,7 +4,7 @@ import '../../css/y/yq06-391u.css';
 import '../../css/r/rte4cibeo.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="yq06-391u"/><path class="rte4cibeo"/>`;
+const content = `<path class="yq06-391u"/><path class="rte4cibeo"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

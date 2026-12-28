@@ -4,7 +4,7 @@ import '../../css/y/yy-f4-1dv.css';
 import '../../css/l/l3-5_c46r.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="yy-f4-1dv"/><path clip-rule="evenodd" class="l3-5_c46r"/>`;
+const content = `<path class="yy-f4-1dv"/><path class="l3-5_c46r"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

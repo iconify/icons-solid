@@ -4,7 +4,7 @@ import '../../css/c/cqgn4zb9y.css';
 import '../../css/i/i2zu83iwi.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="cqgn4zb9y"/><path class="i2zu83iwi"/>`;
+const content = `<path class="cqgn4zb9y"/><path class="i2zu83iwi"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -5,7 +5,7 @@ import '../../css/q/quihcfbar.css';
 import '../../css/k/k8agsabod.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="wetsv3agd"/><path clip-rule="evenodd" class="quihcfbar"/><path class="k8agsabod"/>`;
+const content = `<path class="wetsv3agd"/><path class="quihcfbar"/><path class="k8agsabod"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

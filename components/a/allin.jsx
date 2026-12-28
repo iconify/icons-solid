@@ -4,7 +4,7 @@ import '../../css/x/xvzfdpbjs.css';
 import '../../css/g/gicv_hb8e.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="xvzfdpbjs"/><path class="gicv_hb8e"/>`;
+const content = `<path class="xvzfdpbjs"/><path class="gicv_hb8e"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

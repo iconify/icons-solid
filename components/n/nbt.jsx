@@ -5,7 +5,7 @@ import '../../css/t/tr3-hqbzp.css';
 import '../../css/z/z9_diac_i.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="gn2e4nb2l"/><path class="tr3-hqbzp"/><path class="z9_diac_i"/>`;
+const content = `<path class="gn2e4nb2l"/><path class="tr3-hqbzp"/><path class="z9_diac_i"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

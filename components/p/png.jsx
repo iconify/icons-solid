@@ -4,7 +4,7 @@ import '../../css/p/piu2dnbsw.css';
 import '../../css/q/qapg4nbep.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="piu2dnbsw"/><path clip-rule="evenodd" class="qapg4nbep"/>`;
+const content = `<path class="piu2dnbsw"/><path class="qapg4nbep"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -5,7 +5,7 @@ import '../../css/n/n4hz257hz.css';
 import '../../css/z/zktgoabmd.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="vlz2ze66a"/><path clip-rule="evenodd" class="n4hz257hz"/><path class="zktgoabmd"/>`;
+const content = `<path class="vlz2ze66a"/><path class="n4hz257hz"/><path class="zktgoabmd"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

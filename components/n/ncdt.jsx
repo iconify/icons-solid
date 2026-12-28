@@ -7,7 +7,7 @@ import '../../css/n/nghmr-zxx.css';
 import '../../css/s/spr6fg90x.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="cvq8f1wlj"/><path clip-rule="evenodd" class="jxmx0qioi"/><path class="h3xl-d1kj"/><path clip-rule="evenodd" class="nghmr-zxx"/><path class="spr6fg90x"/>`;
+const content = `<path class="cvq8f1wlj"/><path class="jxmx0qioi"/><path class="h3xl-d1kj"/><path class="nghmr-zxx"/><path class="spr6fg90x"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

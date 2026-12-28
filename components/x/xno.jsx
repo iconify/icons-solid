@@ -4,7 +4,7 @@ import '../../css/m/m3eb4sd6f.css';
 import '../../css/v/v-vpnibfp.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="m3eb4sd6f"/><path clip-rule="evenodd" class="v-vpnibfp"/>`;
+const content = `<path class="m3eb4sd6f"/><path class="v-vpnibfp"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

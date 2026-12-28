@@ -3,7 +3,7 @@ import { splitProps } from 'solid-js';
 import '../../css/k/k7knhzb_t.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="k7knhzb_t"/>`;
+const content = `<path class="k7knhzb_t"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

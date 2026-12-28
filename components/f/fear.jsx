@@ -3,7 +3,7 @@ import { splitProps } from 'solid-js';
 import '../../css/m/mnra-dbom.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="mnra-dbom"/>`;
+const content = `<path class="mnra-dbom"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

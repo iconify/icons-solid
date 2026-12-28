@@ -4,7 +4,7 @@ import '../../css/t/tewny_bsl.css';
 import '../../css/i/ichklriki.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path class="tewny_bsl"/><path clip-rule="evenodd" class="ichklriki"/>`;
+const content = `<path class="tewny_bsl"/><path class="ichklriki"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

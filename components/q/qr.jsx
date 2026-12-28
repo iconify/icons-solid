@@ -8,7 +8,7 @@ import '../../css/c/c3c8skb4r.css';
 import '../../css/b/bh__ek2xm.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<path clip-rule="evenodd" class="th3frzmbn"/><path class="vicwwriiv"/><path clip-rule="evenodd" class="lgqplm52b"/><path clip-rule="evenodd" class="js2ykrl4d"/><path class="c3c8skb4r"/><path class="bh__ek2xm"/>`;
+const content = `<path class="th3frzmbn"/><path class="vicwwriiv"/><path class="lgqplm52b"/><path class="js2ykrl4d"/><path class="c3c8skb4r"/><path class="bh__ek2xm"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

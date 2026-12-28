@@ -10,7 +10,7 @@ import '../../css/e/e2qzznu2d.css';
 import '../../css/c/clasmybek.css';
 
 const viewBox = {"width":512,"height":512};
-const content = `<path class="bh_zu2l2j"/><path class="x7d8rfpeh"/><path class="tjemk4cys"/><g transform="translate(-49)scale(.85333)"><circle class="irufsabzs"/><g class="wgnn0l6mm"><path class="g-yvncbci"/><path class="e2qzznu2d"/><path class="clasmybek"/></g></g>`;
+const content = `<path class="bh_zu2l2j"/><path class="x7d8rfpeh"/><path class="tjemk4cys"/><g transform="translate(-65.2)scale(.85333)"><circle class="irufsabzs"/><g class="wgnn0l6mm"><path class="g-yvncbci"/><path class="e2qzznu2d"/><path class="clasmybek"/></g></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

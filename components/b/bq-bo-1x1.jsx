@@ -10,7 +10,7 @@ import '../../css/m/md65jebwg.css';
 import '../../css/g/g45f7w_lx.css';
 
 const viewBox = {"width":512,"height":512};
-const content = `<path class="erzf03bmv"/><path class="s1810nohf"/><path class="mnfzd7blf"/><g transform="translate(142.2 220.4)scale(1.8963)" class="ejabyfb4b"><path class="es-7hn3di"/><circle class="nfar_epkv"/><circle class="md65jebwg"/><path class="g45f7w_lx"/></g>`;
+const content = `<path class="erzf03bmv"/><path class="s1810nohf"/><path class="mnfzd7blf"/><g transform="translate(142.3 220.4)scale(2.276)" class="ejabyfb4b"><path class="es-7hn3di"/><circle class="nfar_epkv"/><circle class="md65jebwg"/><path class="g45f7w_lx"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

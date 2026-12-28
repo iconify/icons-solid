@@ -3,10 +3,10 @@ import { splitProps } from 'solid-js';
 import '../../css/n/nrj6p8qat.css';
 import '../../css/o/obipuszoe.css';
 import '../../css/w/wz1lycbws.css';
-import '../../css/m/mc5om-8zw.css';
+import '../../css/c/c3gabsbnk.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="nrj6p8qat"><path class="obipuszoe"/><path class="wz1lycbws"/><path class="mc5om-8zw"/></g>`;
+const content = `<g class="nrj6p8qat"><path class="obipuszoe"/><path class="wz1lycbws"/><path class="c3gabsbnk"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -2,13 +2,13 @@ import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
 import '../../css/f/ft5dv1b6b.css';
 import '../../css/q/qsc5b6jii.css';
-import '../../css/p/p391jcbxy.css';
-import '../../css/g/gx0b4bb2m.css';
-import '../../css/l/lb62e-80w.css';
+import '../../css/k/k08tfjuia.css';
+import '../../css/y/yqrxrrbyi.css';
+import '../../css/l/lfhnrubkn.css';
 import '../../css/e/evd33bcww.css';
 
 const viewBox = {"width":24,"height":24};
-const content = `<g class="ft5dv1b6b"><defs><mask id="SVGmknZMZEz" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="p391jcbxy"/></mask></defs><g mask="url(#SVGmknZMZEz)"><path class="gx0b4bb2m"/></g><path class="lb62e-80w"/><path class="evd33bcww"/></g>`;
+const content = `<g class="ft5dv1b6b"><defs><mask id="SVGd0MgPbZj" width="36" height="36" x="-6" y="-6" maskUnits="userSpaceOnUse"><rect class="qsc5b6jii"/><path class="k08tfjuia"/></mask></defs><g mask="url(#SVGd0MgPbZj)"><path class="yqrxrrbyi"/></g><path class="lfhnrubkn"/><path class="evd33bcww"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

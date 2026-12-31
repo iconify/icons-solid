@@ -1,0 +1,30 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+
+const viewBox = {"width":24,"height":24};
+const content = `<style>.gp_8x1bzb {
+  fill: none;
+  stroke: currentColor;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+}
+
+.rsvzw6bws {
+  fill: currentColor;
+  d: path("M6 10C3.9289 10 2 8.0711 2 6C2 3.9289 3.9289 2 6 2C8.0711 2 10 3.9289 10 6C10 8.0711 8.0711 10 6 10ZM18 22C15.9289 22 14 20.0711 14 18C14 15.9289 15.9289 14 18 14C20.0711 14 22 15.9289 22 18C22 20.0711 20.0711 22 18 22Z");
+  stroke: none;
+}
+
+.wipkphjlb {
+  d: path("M6 22L6 9C6.1667 12 8.2 18 15 18L16 18M18 2L18 9M14.7071 5.7071L18 9L21.2929 5.7071");
+}
+</style><g class="gp_8x1bzb"><path class="wipkphjlb"/><path class="rsvzw6bws"/></g>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"keyline-icons:git-branch-arrow-down-sharp-fill"} {...others} />);
+}
+
+export default Component;

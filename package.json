@@ -1,7 +1,7 @@
 {
   "name": "@iconify-solid/material-icon-theme",
   "type": "module",
-  "version": "1.0.28",
+  "version": "1.0.29",
   "homepage": "https://icon-sets.iconify.design/material-icon-theme/",
   "bugs": "https://github.com/iconify/icons-solid/issues",
   "license": "MIT",
@@ -2802,6 +2802,10 @@
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/f/folder-views-open.jsx"
     },
+    "./folder-vite": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/f/folder-vite.jsx"
+    },
     "./folder-vm": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/f/folder-vm.jsx"
@@ -3229,6 +3233,10 @@
     "./jinja-light": {
       "types": "./types/vn2rmosy.d.ts",
       "default": "./components/j/jinja-light.jsx"
+    },
+    "./js-beautify": {
+      "types": "./types/vn2rmosy.d.ts",
+      "default": "./components/j/js-beautify.jsx"
     },
     "./jsconfig": {
       "types": "./types/vn2rmosy.d.ts",

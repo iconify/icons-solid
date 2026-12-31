@@ -14,11 +14,11 @@ const content = `<style>.afat2cbgp {
   stroke-width: var(--svg-stroke-width--2px, 2px);
 }
 
-.nsswoibhz {
+.tf32l9dka {
   stroke-opacity: 0.4;
-  d: path("M12 10.6V4H7a2 2 0 0 0-2 2v14");
+  d: path("M12 10.6V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v14");
 }
-</style><g class="nrj6p8qat"><path class="nsswoibhz"/><path class="afat2cbgp"/></g>`;
+</style><g class="nrj6p8qat"><path class="tf32l9dka"/><path class="afat2cbgp"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

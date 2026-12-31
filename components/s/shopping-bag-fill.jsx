@@ -2,11 +2,11 @@ import { Icon } from '@iconify/css-solid';
 import { splitProps } from 'solid-js';
 
 const viewBox = {"width":24,"height":24};
-const content = `<style>.m1gj11wiv {
+const content = `<style>.vladez7th {
   fill: currentColor;
-  d: path("M8.126 5a4 4 0 0 1 7.748 0H17a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3Zm2.141 0h3.466a2 2 0 0 0-3.466 0");
+  d: path("M7.099 6a5.003 5.003 0 0 1 9.802 0H17a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3ZM9.17 6h5.66a3.002 3.002 0 0 0-5.66 0");
 }
-</style><path class="m1gj11wiv"/>`;
+</style><path class="vladez7th"/>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

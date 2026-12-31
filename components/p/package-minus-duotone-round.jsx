@@ -14,12 +14,12 @@ const content = `<style>.d3fqwacwl {
   fill: none;
 }
 
-.ftbyj6eil {
+.yr6a0z53d {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M5 6c.569-1.137 1.695-1.999 3-2h8c1.305.001 2.431.863 3 2l1 2H4Z");
+  d: path("m4 8l1-2c.569-1.137 1.695-1.999 3-2h8c1.305.001 2.431.863 3 2l1 2Z");
 }
-</style><g class="ft5dv1b6b"><path class="ftbyj6eil"/><path class="d3fqwacwl"/></g>`;
+</style><g class="ft5dv1b6b"><path class="yr6a0z53d"/><path class="d3fqwacwl"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

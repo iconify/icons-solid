@@ -14,12 +14,12 @@ const content = `<style>.abiwwp56o {
   fill: none;
 }
 
-.onxvj9b_v {
+.o9yxrojff {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M3 8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z");
+  d: path("M21 8H3a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4");
 }
-</style><g class="ft5dv1b6b"><path class="onxvj9b_v"/><path class="abiwwp56o"/></g>`;
+</style><g class="ft5dv1b6b"><path class="o9yxrojff"/><path class="abiwwp56o"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

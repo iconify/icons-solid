@@ -14,12 +14,12 @@ const content = `<style>.az5pizbua {
   fill: none;
 }
 
-.ypziembin {
+.pvrkq2byu {
   fill: currentColor;
   fill-opacity: var(--svg-fill-opacity--0-2, 0.2);
-  d: path("M6 4h12l2 4H4Z");
+  d: path("m4 8l2-4h12l2 4Z");
 }
-</style><g class="ft5dv1b6b"><path class="ypziembin"/><path class="az5pizbua"/></g>`;
+</style><g class="ft5dv1b6b"><path class="pvrkq2byu"/><path class="az5pizbua"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

@@ -10,11 +10,11 @@ const content = `<style>.b2311_gcp {
   fill: currentColor;
 }
 
-.mkn80r4hx {
+.eqnz4wbvn {
   fill-opacity: var(--svg-fill-opacity--0-4, 0.4);
-  d: path("M21 19a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3Z");
+  d: path("M3 7a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3Z");
 }
-</style><g class="cuyn6tgcc"><path class="mkn80r4hx"/><path class="b2311_gcp"/></g>`;
+</style><g class="cuyn6tgcc"><path class="eqnz4wbvn"/><path class="b2311_gcp"/></g>`;
 
 /** @param props {{width?: string; height?: string;}} */
 function Component(props) {

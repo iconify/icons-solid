@@ -1,0 +1,22 @@
+import { Icon } from '@iconify/css-solid';
+import { splitProps } from 'solid-js';
+
+const viewBox = {"width":24,"height":24};
+const content = `<style>.irp7uycmd {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: var(--svg-stroke-width--2px, 2px);
+  d: path("M4 5h16v16H4Zm4-2v2m8-2v2M4 9h16m-8 3l1 2l2.333.333L13.667 16L14 18l-2-1l-2 1l.333-2l-1.666-1.667L11 14Z");
+}
+</style><path class="irp7uycmd"/>`;
+
+/** @param props {{width?: string; height?: string;}} */
+function Component(props) {
+	const [local, others] = splitProps(props, ["width","height"]);
+
+	return (<Icon width={local.width} height={local.height} viewBox={viewBox} content={content} fallback={"coolicons:calendar-star-sharp"} {...others} />);
+}
+
+export default Component;
